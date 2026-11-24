@@ -642,6 +642,7 @@ img { max-width: 100%; display: block; }
   white-space: nowrap;
 }
 
+.role-first,
 .role-cofirst {
   color: #7ef0d5;
   background: rgba(0, 212, 170, 0.13);
@@ -907,6 +908,7 @@ img { max-width: 100%; display: block; }
   text-transform: uppercase;
 }
 
+.modal-tags .role-first,
 .modal-tags .role-cofirst {
   border-radius: 999px;
   font-family: var(--font-mono);
