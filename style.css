@@ -1003,6 +1003,7 @@ img { max-width: 100%; display: block; }
 
 .carousel-slide img {
   width: 100%;
+  height: auto;
   display: block;
 }
 
