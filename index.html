@@ -4,344 +4,176 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>黄涛 | Tao Huang</title>
-  <meta name="description" content="Tao Huang (黄涛) – Senior student at Tianjin University. Research interests: LLM, MLLM, Diffusion Models. Interning at Tencent Hunyuan." />
-  <link rel="stylesheet" href="style.css?v=5" />
+  <meta name="description" content="Tao Huang (黄涛) – Master's student in Computer Science at Tianjin University. Research interests: LLM, MLLM, Diffusion Models. Former research intern at Tencent Hunyuan." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tao Huang 黄涛" />
+  <meta property="og:description" content="Master's student at Tianjin University, researching LLMs and diffusion models." />
+  <meta property="og:url" content="https://totalhuang.github.io/" />
+  <meta property="og:image" content="https://totalhuang.github.io/assets/photo.webp" />
+  <link rel="icon" href="assets/avatar.webp" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=6" />
 </head>
 <body>
-
-  <!-- ========== NAVBAR ========== -->
-  <nav class="navbar" id="navbar">
-    <div class="nav-container">
-      <a class="nav-logo" href="#hero">TH</a>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#news">News</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <!-- ========== HERO ========== -->
-  <section class="hero" id="hero">
-    <div class="hero-bg">
-      <div class="blob blob-1"></div>
-      <div class="blob blob-2"></div>
-      <div class="blob blob-3"></div>
-    </div>
-    <div class="hero-content">
-      <div class="hero-avatar">
-        <div class="avatar-ring">
-          <img src="assets/avatar.JPG" alt="黄涛" class="avatar-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
-          <div class="avatar-placeholder">TH</div>
-        </div>
-      </div>
-      <div class="hero-text">
-        <p class="hero-greeting">Hi, I'm</p>
-        <h1 class="hero-name">黄涛 <span class="name-en">Tao Huang</span></h1>
-        <p class="hero-tagline">Senior Student @ Tianjin University · LLM &amp; Diffusion Models Researcher</p>
-        <p class="hero-bio">
-          I am a senior undergraduate student at Tianjin University, supervised by
-          <a href="https://scholar.google.com/citations?user=6KeTXm4AAAAJ" target="_blank" style="color:var(--accent-2)">Prof. Bing Cao</a>.
-          My research interests lie in Large Language Models (LLM), Multimodal LLMs (MLLM), and Diffusion Models.
-          During my research internship at <strong>Tencent Hunyuan</strong>, I am working on generative models.
-        </p>
-        <div class="hero-links">
-          <!-- TODO: 填写你实际的链接，删除不需要的，取消注释需要的 -->
-          <a href="mailto:huang_tao@tju.edu.cn" class="link-badge link-email" title="Email">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-            Email
-          </a>
-          <a href="https://github.com/totalhuang" class="link-badge link-github" target="_blank" title="GitHub">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
-            GitHub
-          </a>
-          <a href="https://scholar.google.com/citations?user=TaM4e4wAAAAJ" class="link-badge link-scholar" target="_blank" title="Google Scholar">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.94A8 8 0 0 1 12 10a8 8 0 0 1 7.162 3.44L24 9.5z"/></svg>
-            Scholar
-          </a>
-          <!-- <a href="#" class="link-badge link-cv" target="_blank" title="CV / Resume">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-            CV
-          </a> -->
-          <!-- <a href="#" class="link-badge link-twitter" target="_blank" title="Twitter / X">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            Twitter
-          </a> -->
-          <!-- <a href="#" class="link-badge link-linkedin" target="_blank" title="LinkedIn">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-            LinkedIn
-          </a>
-          <a href="#" class="link-badge link-wechat" title="WeChat">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.691 2.188C3.891 2.188 0 5.476 0 9.53c0 2.212 1.17 4.203 3.002 5.55a.59.59 0 0 1 .213.665l-.39 1.48c-.019.07-.048.141-.048.213 0 .163.13.295.29.295a.328.328 0 0 0 .168-.054l1.903-1.086a.864.864 0 0 1 .717-.098 10.16 10.16 0 0 0 2.837.403c.276 0 .543-.027.811-.05-.857-2.578.157-4.972 1.932-6.446 1.703-1.415 3.882-1.98 5.853-1.838-.576-3.583-4.196-6.367-8.597-6.367zm-2.065 3.53a1.13 1.13 0 0 1 1.13 1.13 1.13 1.13 0 0 1-1.13 1.13 1.13 1.13 0 0 1-1.13-1.13 1.13 1.13 0 0 1 1.13-1.13zm4.27 0a1.13 1.13 0 0 1 1.13 1.13 1.13 1.13 0 0 1-1.13 1.13 1.13 1.13 0 0 1-1.13-1.13 1.13 1.13 0 0 1 1.13-1.13zm6.137 3.27c-4.03 0-7.307 2.75-7.307 6.14 0 3.39 3.276 6.14 7.307 6.14.895 0 1.748-.131 2.548-.367a.7.7 0 0 1 .578.074l1.524.87a.266.266 0 0 0 .135.043.236.236 0 0 0 .234-.235c0-.058-.023-.112-.038-.168l-.312-1.189a.474.474 0 0 1 .172-.534C22.887 17.958 24 16.262 24 14.42c0-3.39-3.276-6.432-7.307-6.432zm-2.697 3.14a.91.91 0 0 1 .91.91.91.91 0 0 1-.91.91.91.91 0 0 1-.91-.91.91.91 0 0 1 .91-.91zm5.39 0a.91.91 0 0 1 .91.91.91.91 0 0 1-.91.91.91.91 0 0 1-.91-.91.91.91 0 0 1 .91-.91z"/></svg>
-            WeChat
-          </a> -->
-        </div>
-      </div>
-    </div>
-    <a href="#about" class="scroll-indicator" aria-label="Scroll down">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-    </a>
-  </section>
-
-  <!-- ========== ABOUT ========== -->
-  <section class="section" id="about">
-    <div class="container">
-      <h2 class="section-title"><span class="section-num">01.</span> About Me</h2>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>
-            I am currently a senior undergraduate student majoring in Computer Science at <strong>Tianjin University</strong>, under the supervision of
-            <a href="https://scholar.google.com/citations?user=6KeTXm4AAAAJ" target="_blank" style="color:var(--accent-2)">Prof. Bing Cao</a>.
-            My research primarily focuses on generative AI, particularly in text-to-image and text-to-video generation.
+  <div class="page">
+    <header class="profile" id="top">
+      <div class="inner">
+        <nav aria-label="Main">
+          <a href="#publications">Publications</a>
+          <a href="#about">About</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <img class="portrait" src="assets/photo.webp" width="1000" height="1001" alt="Portrait of Tao Huang" />
+        <div class="intro">
+          <h1>Tao Huang <span lang="zh">黄涛</span></h1>
+          <p class="tagline">Master's Student @ Tianjin University · LLM &amp; Diffusion Models Researcher</p>
+          <p class="bio">
+            I am a master's student at Tianjin University, supervised by <a href="https://scholar.google.com/citations?user=6KeTXm4AAAAJ" target="_blank" rel="noopener">Prof. Bing Cao</a>.
+            My research interests lie in Large Language Models (LLM), Multimodal LLMs (MLLM), and Diffusion Models.
+            Previously, I was a research intern at Tencent Hunyuan, where I worked on generative models.
           </p>
-          <p>
-            In 2023–2024, I was a member of the Tianjin University Competitive Programming Team, where I actively participated in various programming contests. I am honored to have won a Silver Medal in the ICPC EC Final, which was a significant milestone in my competitive programming journey.
+          <p class="links">
+            <a href="mailto:huang_tao@tju.edu.cn">Email</a>
+            <a href="https://scholar.google.com/citations?user=TaM4e4wAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+            <a href="https://github.com/totalhuang" target="_blank" rel="noopener">GitHub</a>
           </p>
-          <p>
-            Previously, I interned at <strong>Tencent Hunyuan</strong>, where I researched RLHF (Reinforcement Learning from Human Feedback) for generative models and evaluated video generation models. My recent project, <em>MixGRPO</em>, explores unlocking efficiency in flow-based GRPO training via mixed ODE-SDE strategies.
-          </p>
-          <div class="skills-block">
-            <p class="skills-label">Research Interests:</p>
-            <div class="skills-tags">
-              <span class="tag">Large Language Models</span>
-              <span class="tag">Multimodal LLM</span>
-              <span class="tag">Diffusion Models</span>
-              <span class="tag">RLHF / GRPO</span>
-              <span class="tag">Flow Matching</span>
-            </div>
-          </div>
-        </div>
-        <div class="about-photo">
-          <div class="photo-frame">
-            <img src="assets/photo.PNG" alt="黄涛" onerror="this.parentElement.classList.add('photo-empty')" />
-          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </header>
 
-  <!-- ========== EDUCATION ========== -->
-  <section class="section section-alt" id="education">
-    <div class="container">
-      <h2 class="section-title"><span class="section-num">02.</span> Education</h2>
-      <div class="timeline">
-
-        <!-- Bachelor's degree -->
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3 class="tl-degree">B.Sc. in Computer Science</h3>
-                <p class="tl-school">Tianjin University (天津大学)</p>
-              </div>
-              <span class="tl-date">2022 – 2026</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Master's degree -->
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3 class="tl-degree">M.Sc. in Computer Science</h3>
-                <p class="tl-school">Tianjin University (天津大学)</p>
-              </div>
-              <span class="tl-date">2026 – 2029</span>
-            </div>
-            <div class="timeline-details">
-              <p>
-                <strong>Supervisor:</strong> Prof. Bing Cao<br>
-                <strong>Research focus:</strong> Multimodal LLM, Generative Models
-              </p>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== NEWS ========== -->
-  <section class="section" id="news">
-    <div class="container">
-      <h2 class="section-title"><span class="section-num">03.</span> News & Publications</h2>
-
-      <div class="news-list" id="newsList">
-
-        <!-- ====== NEWS ITEM TEMPLATE ======
-             复制下面这个 .news-item 块来添加新条目。
-             data-modal 属性对应下方的弹窗 id，删除该属性可禁用点击展开。
+    <main>
+      <section id="publications">
+        <h2>Publications</h2>
+        <p class="note">Select a paper for its abstract, figures and links. <sup>*</sup> Equal contribution.</p>
+        <div class="papers">
+        <!--
+          To add a paper: copy one <article class="paper"> below, put its images in assets/,
+          and point data-modal at the id of its details block near the end of this file.
         -->
-
-        <!-- MSBench paper -->
-        <div class="news-item" data-modal="modal-msbench">
-          <div class="news-meta">
-            <span class="news-date">2026.11</span>
-            <span class="news-badge badge-paper">Paper</span>
-            <span class="news-role role-first">First Author</span>
-          </div>
-          <div class="news-body">
-            <p class="news-title">MSBench: Benchmarking Script-Controlled Multi-Shot Text-to-Video Generation</p>
-            <p class="news-venue"><span class="author-self">Tao Huang</span>, ZiHao Liang, Junhao Liu, Junzhe Li, Yuancheng Wei, Sifan Zuo, Beiming Yu, Taojin Liu, Zhuoyang Li, Bing Cao · <em>arXiv preprint, 2026</em></p>
-          </div>
-          <button class="news-expand" aria-label="View MSBench details">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-          </button>
-        </div>
-
-        <!-- ATLAS paper -->
-        <div class="news-item news-item-accepted" data-modal="modal-atlas">
-          <div class="news-meta">
-            <span class="news-date">2026.07</span>
-            <span class="news-badge badge-paper">Paper</span>
-          </div>
-          <div class="news-body">
-            <p class="news-title">Think, Plan, Paint: Layout-Aware Reasoning for Controllable Image Generation in Unified Models</p>
-            <p class="news-venue">Junhao Liu, Jian-Wei Zhang, <span class="author-self">Tao Huang</span>, Miles Yang, Zhao Zhong, Liefeng Bo · <span class="venue-highlight">NeurIPS 2026</span></p>
-          </div>
-          <button class="news-expand" aria-label="View ATLAS details">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-          </button>
-        </div>
-
-        <!-- HYDRA-X paper -->
-        <div class="news-item news-item-accepted" data-modal="modal-hydra-x">
-          <div class="news-meta">
-            <span class="news-date">2026.06</span>
-            <span class="news-badge badge-paper">Paper</span>
-          </div>
-          <div class="news-body">
-            <p class="news-title">HYDRA-X: Native Unified Multimodal Models with Holistic Visual Tokenizers</p>
-            <p class="news-venue">Guozhen Zhang<sup class="equal-mark" aria-label="Equal contribution">*</sup>, Xuerui Qiu<sup class="equal-mark" aria-label="Equal contribution">*</sup>, Yutao Cui<sup class="equal-mark" aria-label="Equal contribution">*</sup>, Tianhui Song, Changlin Li, Junzhe Li, <span class="author-self">Tao Huang</span>, Xiao Zhang, Yang Li, Jianbing Wu, Miles Yang, Zhao Zhong, Liefeng Bo, Limin Wang · <span class="venue-highlight">NeurIPS 2026</span></p>
-          </div>
-          <button class="news-expand" aria-label="View HYDRA-X details">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-          </button>
-        </div>
-
-        <!-- Precise paper -->
-        <div class="news-item news-item-accepted" data-modal="modal-precise">
-          <div class="news-meta">
-            <span class="news-date">2026.05</span>
-            <span class="news-badge badge-paper">Paper</span>
-            <span class="news-role role-cofirst">Co-first Author</span>
-          </div>
-          <div class="news-body">
-            <p class="news-title">Precise: SDE-Consistent Stochastic Sampling for RL Post-Training of Flow-Matching Models</p>
-            <p class="news-venue">Jade Zou<sup class="equal-mark" aria-label="Equal contribution">*</sup>, <span class="author-self">Tao Huang<sup class="equal-mark" aria-label="Equal contribution">*</sup></span>, Weijie Kong<sup class="equal-mark" aria-label="Equal contribution">*</sup>, Junzhe Li, Yue Wu, Qi Tian, Jiangfeng Xiong, Jianwei Zhang, Liefeng Bo, Zhao Zhong · <span class="venue-highlight">NeurIPS 2026</span></p>
-          </div>
-          <button class="news-expand" aria-label="查看详情">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-          </button>
-        </div>
-
-        <!-- DiffCap-Bench -->
-        <div class="news-item" data-modal="modal-diffcap">
-          <div class="news-meta">
-            <span class="news-date">2026.05</span>
-            <span class="news-badge badge-paper">Paper</span>
-          </div>
-          <div class="news-body">
-            <p class="news-title">DiffCap-Bench: A Comprehensive, Challenging, Robust Benchmark for Image Difference Captioning
+        <article class="paper">
+          <div class="figure"><img src="assets/msbench-2.webp" width="1440" height="810" alt="MSBench evaluation pipeline" loading="lazy" /></div>
+          <div>
+            <p class="meta"><span>2026.11</span><span class="">arXiv preprint, 2026</span><span class="role">First author</span></p>
+            <h3><button type="button" data-modal="modal-msbench">MSBench: Benchmarking Script-Controlled Multi-Shot Text-to-Video Generation</button></h3>
+            <p class="authors"><span class="author-self">Tao Huang</span>, ZiHao Liang, Junhao Liu, Junzhe Li, Yuancheng Wei, Sifan Zuo, Beiming Yu, Taojin Liu, Zhuoyang Li, Bing Cao</p>
+            <p class="links">
+              <a href="https://arxiv.org/abs/2611.29417" target="_blank" rel="noopener">arXiv</a>
+              <a href="https://totalhuang.github.io/MSBench-page/" target="_blank" rel="noopener">Project</a>
+              <a href="https://github.com/totalhuang/MSBench" target="_blank" rel="noopener">Code</a>
+              <a href="https://huggingface.co/datasets/totalhuang/MSBench" target="_blank" rel="noopener">Dataset</a>
             </p>
-            <p class="news-venue">Yuancheng Wei<sup class="equal-mark" aria-label="Equal contribution">*</sup>, Haojie Zhang<sup class="equal-mark" aria-label="Equal contribution">*</sup>, Linli Yao, Lei Li, Jiali Chen, <span class="author-self">Tao Huang</span>, Yiting Lu, Duojun Huang, Xin Li, Zhao Zhong · <em>arXiv preprint, 2026</em></p>
           </div>
-          <button class="news-expand" aria-label="查看详情">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <polyline points="9 18 15 12 9 6" />
-            </svg>
-          </button>
+        </article>
+
+        <article class="paper">
+          <div class="figure"><img src="assets/atlas-1.webp" width="1822" height="942" alt="ATLAS plans a layout before painting the image" loading="lazy" /></div>
+          <div>
+            <p class="meta"><span>2026.07</span><span class="accepted">NeurIPS 2026</span></p>
+            <h3><button type="button" data-modal="modal-atlas">Think, Plan, Paint: Layout-Aware Reasoning for Controllable Image Generation in Unified Models</button></h3>
+            <p class="authors">Junhao Liu, Jian-Wei Zhang, <span class="author-self">Tao Huang</span>, Miles Yang, Zhao Zhong, Liefeng Bo</p>
+            <p class="links">
+              <a href="https://arxiv.org/abs/2607.16409" target="_blank" rel="noopener">arXiv</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="figure"><img src="assets/hydra-x-1.webp" width="1280" height="800" alt="Tasks HYDRA-X handles in one model" loading="lazy" /></div>
+          <div>
+            <p class="meta"><span>2026.06</span><span class="accepted">NeurIPS 2026</span></p>
+            <h3><button type="button" data-modal="modal-hydra-x">HYDRA-X: Native Unified Multimodal Models with Holistic Visual Tokenizers</button></h3>
+            <p class="authors">Guozhen Zhang<sup class="equal-mark" aria-label="Equal contribution">*</sup>, Xuerui Qiu<sup class="equal-mark" aria-label="Equal contribution">*</sup>, Yutao Cui<sup class="equal-mark" aria-label="Equal contribution">*</sup>, Tianhui Song, Changlin Li, Junzhe Li, <span class="author-self">Tao Huang</span>, Xiao Zhang, Yang Li, Jianbing Wu, Miles Yang, Zhao Zhong, Liefeng Bo, Limin Wang</p>
+            <p class="links">
+              <a href="https://arxiv.org/abs/2606.13289" target="_blank" rel="noopener">arXiv</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="figure"><img src="assets/precise-1.webp" width="1672" height="941" alt="How Precise balances exploration during denoising" loading="lazy" /></div>
+          <div>
+            <p class="meta"><span>2026.05</span><span class="accepted">NeurIPS 2026</span><span class="role">Co-first author</span></p>
+            <h3><button type="button" data-modal="modal-precise">Precise: SDE-Consistent Stochastic Sampling for RL Post-Training of Flow-Matching Models</button></h3>
+            <p class="authors">Jade Zou<sup class="equal-mark" aria-label="Equal contribution">*</sup>, <span class="author-self">Tao Huang<sup class="equal-mark" aria-label="Equal contribution">*</sup></span>, Weijie Kong<sup class="equal-mark" aria-label="Equal contribution">*</sup>, Junzhe Li, Yue Wu, Qi Tian, Jiangfeng Xiong, Jianwei Zhang, Liefeng Bo, Zhao Zhong</p>
+            <p class="links">
+              <a href="https://arxiv.org/abs/2605.23522" target="_blank" rel="noopener">arXiv</a>
+              <a href="https://totalhuang.github.io/Precise-SDE-Project-Page/" target="_blank" rel="noopener">Project</a>
+              <a href="https://github.com/Tencent-Hunyuan/Precise" target="_blank" rel="noopener">Code</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="figure"><img src="assets/diffcap-bench-1.webp" width="1188" height="646" alt="DiffCap-Bench example with captions and evaluation" loading="lazy" /></div>
+          <div>
+            <p class="meta"><span>2026.05</span><span class="">arXiv preprint, 2026</span></p>
+            <h3><button type="button" data-modal="modal-diffcap">DiffCap-Bench: A Comprehensive, Challenging, Robust Benchmark for Image Difference Captioning</button></h3>
+            <p class="authors">Yuancheng Wei<sup class="equal-mark" aria-label="Equal contribution">*</sup>, Haojie Zhang<sup class="equal-mark" aria-label="Equal contribution">*</sup>, Linli Yao, Lei Li, Jiali Chen, <span class="author-self">Tao Huang</span>, Yiting Lu, Duojun Huang, Xin Li, Zhao Zhong</p>
+            <p class="links">
+              <a href="https://arxiv.org/abs/2605.04503" target="_blank" rel="noopener">arXiv</a>
+              <a href="https://github.com/wyclike/DiffCap-Bench" target="_blank" rel="noopener">Code</a>
+            </p>
+          </div>
+        </article>
+
+        <article class="paper">
+          <div class="figure"><img src="assets/mixgrpo-2.webp" width="1296" height="746" alt="Images generated with MixGRPO and other methods" loading="lazy" /></div>
+          <div>
+            <p class="meta"><span>2025.07</span><span class="accepted">ECCV 2026</span><span class="role">Co-first author</span></p>
+            <h3><button type="button" data-modal="modal-mixgrpo">MixGRPO: Unlocking Flow-based GRPO Efficiency with Mixed ODE-SDE</button></h3>
+            <p class="authors">Junzhe Li<sup class="equal-mark" aria-label="Equal contribution">*</sup>, Yutao Cui<sup class="equal-mark" aria-label="Equal contribution">*</sup>, <span class="author-self">Tao Huang<sup class="equal-mark" aria-label="Equal contribution">*</sup></span>, Weijie Kong, Chuxuan Zeng, Yiming Cheng, Yinping Ma, Chun Fan, Miles Yang, Zhao Zhong, Liefeng Bo</p>
+            <p class="links">
+              <a href="https://arxiv.org/abs/2507.21802" target="_blank" rel="noopener">arXiv</a>
+              <a href="https://tulvgengenr.github.io/MixGRPO-Project-Page/" target="_blank" rel="noopener">Project</a>
+              <a href="https://github.com/Tencent-Hunyuan/MixGRPO" target="_blank" rel="noopener">Code</a>
+            </p>
+          </div>
+        </article>
         </div>
+      </section>
 
-        <!-- MixGRPO paper -->
-        <div class="news-item news-item-accepted" data-modal="modal-mixgrpo">
-          <div class="news-meta">
-            <span class="news-date">2025.07</span>
-            <span class="news-badge badge-paper">Paper</span>
-            <span class="news-role role-cofirst">Co-first Author</span>
-          </div>
-          <div class="news-body">
-            <p class="news-title">MixGRPO: Unlocking Flow-based GRPO Efficiency with Mixed ODE-SDE</p>
-            <p class="news-venue">Junzhe Li<sup class="equal-mark" aria-label="Equal contribution">*</sup>, Yutao Cui<sup class="equal-mark" aria-label="Equal contribution">*</sup>, <span class="author-self">Tao Huang<sup class="equal-mark" aria-label="Equal contribution">*</sup></span>, Weijie Kong, Chuxuan Zeng, Yiming Cheng, Yinping Ma, Chun Fan, Miles Yang, Zhao Zhong, Liefeng Bo · <span class="venue-highlight">ECCV 2026</span></p>
-          </div>
-          <button class="news-expand" aria-label="查看详情">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-          </button>
+      <section id="about">
+        <h2>About</h2>
+        <div class="prose">
+          <p>I am currently a master's student in Computer Science at Tianjin University, under the supervision of <a href="https://scholar.google.com/citations?user=6KeTXm4AAAAJ" target="_blank" rel="noopener">Prof. Bing Cao</a>. My research primarily focuses on generative AI, particularly in text-to-image and text-to-video generation.</p>
+          <p>In 2023–2024, I was a member of the Tianjin University Competitive Programming Team, where I actively participated in various programming contests. I am honored to have won a Silver Medal in the ICPC EC Final, which was a significant milestone in my competitive programming journey.</p>
+          <p>Previously, I interned at Tencent Hunyuan, where I researched RLHF (Reinforcement Learning from Human Feedback) for generative models and evaluated video generation models. My recent project, MixGRPO, explores unlocking efficiency in flow-based GRPO training via mixed ODE-SDE strategies.</p>
+          <p><strong>Research interests:</strong> Large Language Models, Multimodal LLM, Diffusion Models, RLHF / GRPO, Flow Matching</p>
         </div>
+      </section>
 
-        <!-- Internship at Tencent Hunyuan -->
-        <div class="news-item" data-modal="modal-inter-tencent">
-          <div class="news-meta">
-            <span class="news-date">2025.04 - 2026.04</span>
-            <span class="news-badge badge-misc">Intern</span>
-          </div>
-          <div class="news-body">
-            <p class="news-title">Research Intern at Tencent Hunyuan</p>
-            <p class="news-venue">Working on flow-based generative models.</p>
-          </div>
-          <button class="news-expand" aria-label="查看详情">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-          </button>
-        </div>
+      <section id="education">
+        <h2>Education and experience</h2>
+        <ol class="history">
+          <li>
+            <span class="when">2026 – 2029</span>
+            <div><h3>M.Sc. in Computer Science</h3><p>Tianjin University (天津大学)</p><p>Supervisor: Prof. Bing Cao</p><p>Research focus: Multimodal LLM, Generative Models</p></div>
+          </li>
+          <li class="opens">
+            <span class="when">2025.04 – 2026.04</span>
+            <div><h3><button type="button" data-modal="modal-inter-tencent">Research Intern at Tencent Hunyuan</button></h3><p>Worked on flow-based generative models.</p></div>
+          </li>
+          <li>
+            <span class="when">2022 – 2026</span>
+            <div><h3>B.Sc. in Computer Science</h3><p>Tianjin University (天津大学)</p></div>
+          </li>
+        </ol>
+      </section>
 
-        <!-- Placeholder for future papers/awards – add below as needed -->
-        <!-- Example:
-        <div class="news-item" data-modal="modal-paper2">
-          <div class="news-meta">
-            <span class="news-date">YYYY.MM</span>
-            <span class="news-badge badge-paper">Paper</span>
-          </div>
-          <div class="news-body">
-            <p class="news-title">[论文标题]</p>
-            <p class="news-venue">[作者] · <em>[会议/期刊]</em></p>
-          </div>
-          <button class="news-expand" aria-label="查看详情">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
-          </button>
-        </div>
-        -->
-
-      </div>
-
-      <button class="btn-show-more" id="btnShowMore" style="display:none">Show more</button>
-    </div>
-  </section>
-
-  <!-- ========== CONTACT ========== -->
-  <section class="section section-alt" id="contact">
-    <div class="container container-narrow">
-      <h2 class="section-title centered"><span class="section-num">04.</span> Get In Touch</h2>
-      <p class="contact-desc">
-        <!-- TODO: 联系方式说明 -->
-        Feel free to reach out for collaborations, questions, or just a chat!
-      </p>
-      <div class="contact-links">
-        <a href="mailto:huang_tao@tju.edu.cn" class="btn-primary">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-          Send Email
-        </a>
-        <a href="https://github.com/totalhuang" target="_blank" class="btn-secondary">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
-          GitHub
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== FOOTER ========== -->
-  <footer class="footer">
-    <p>Designed & Built by 黄涛 · <a href="https://github.com/totalhuang/totalhuang.github.io" target="_blank">Source</a></p>
-  </footer>
+      <footer id="contact">
+        <h2>Get in touch</h2>
+        <p>Feel free to reach out for collaborations, questions, or just a chat!</p>
+        <p class="links">
+          <a href="mailto:huang_tao@tju.edu.cn">huang_tao@tju.edu.cn</a>
+          <a href="https://github.com/totalhuang" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/totalhuang/totalhuang.github.io" target="_blank" rel="noopener">Source</a>
+        </p>
+      </footer>
+    </main>
+  </div>
 
   <!-- ========== MODALS (论文详情弹窗) ========== -->
 
@@ -367,13 +199,13 @@
         <div class="carousel">
           <div class="carousel-track">
             <div class="carousel-slide">
-              <img src="assets/msbench-1.png" alt="MSBench overview and example script-controlled shots" loading="lazy">
+              <img src="assets/msbench-1.webp" width="1440" height="810" alt="MSBench overview and example script-controlled shots" loading="lazy">
             </div>
             <div class="carousel-slide">
-              <img src="assets/msbench-2.png" alt="MSBench evaluation pipeline and metrics" loading="lazy">
+              <img src="assets/msbench-2.webp" width="1440" height="810" alt="MSBench evaluation pipeline and metrics" loading="lazy">
             </div>
             <div class="carousel-slide">
-              <img src="assets/msbench-3.png" alt="MSBench Table 1. Main results on the 250-script base set (4 s and 8 s)" loading="lazy">
+              <img src="assets/msbench-3.webp" width="1712" height="908" alt="MSBench Table 1. Main results on the 250-script base set (4 s and 8 s)" loading="lazy">
             </div>
           </div>
           <button class="carousel-btn carousel-prev" aria-label="Previous image">‹</button>
@@ -425,13 +257,13 @@
         <div class="carousel">
           <div class="carousel-track">
             <div class="carousel-slide">
-              <img src="assets/atlas-1.png" alt="ATLAS Think, Plan, and Paint workflow" loading="lazy">
+              <img src="assets/atlas-1.webp" width="1822" height="942" alt="ATLAS Think, Plan, and Paint workflow" loading="lazy">
             </div>
             <div class="carousel-slide">
-              <img src="assets/atlas-2.png" alt="ATLAS framework overview" loading="lazy">
+              <img src="assets/atlas-2.webp" width="1482" height="304" alt="ATLAS framework overview" loading="lazy">
             </div>
             <div class="carousel-slide">
-              <img src="assets/atlas-3.png" alt="ATLAS qualitative image generation results" loading="lazy">
+              <img src="assets/atlas-3.webp" width="1601" height="900" alt="ATLAS qualitative image generation results" loading="lazy">
             </div>
           </div>
           <button class="carousel-btn carousel-prev" aria-label="Previous image">‹</button>
@@ -472,13 +304,13 @@
         <div class="carousel">
           <div class="carousel-track">
             <div class="carousel-slide">
-              <img src="assets/hydra-x-1.png?v=2" alt="HYDRA-X unified multimodal capabilities" loading="lazy" onerror="this.style.display='none'">
+              <img src="assets/hydra-x-1.webp" width="1280" height="800" alt="HYDRA-X unified multimodal capabilities" loading="lazy" onerror="this.style.display='none'">
             </div>
             <div class="carousel-slide">
-              <img src="assets/hydra-x-2.png?v=2" alt="HYDRA-X architecture and holistic tokenizer" loading="lazy" onerror="this.style.display='none'">
+              <img src="assets/hydra-x-2.webp" width="1280" height="800" alt="HYDRA-X architecture and holistic tokenizer" loading="lazy" onerror="this.style.display='none'">
             </div>
             <div class="carousel-slide">
-              <img src="assets/hydra-x-3.png?v=2" alt="HYDRA-X qualitative image editing comparison" loading="lazy" onerror="this.style.display='none'">
+              <img src="assets/hydra-x-3.webp" width="1280" height="800" alt="HYDRA-X qualitative image editing comparison" loading="lazy" onerror="this.style.display='none'">
             </div>
           </div>
           <button class="carousel-btn carousel-prev" aria-label="Previous image">‹</button>
@@ -522,14 +354,13 @@
         <div class="carousel">
           <div class="carousel-track">
             <div class="carousel-slide">
-              <!-- TODO: 将图片保存为 assets/precise-1.png, -2.png, -3.png 等 -->
-              <img src="assets/precise-1.png" alt="Precise overview" onerror="this.style.display='none'">
+              <img src="assets/precise-1.webp" width="1672" height="941" alt="Precise overview" loading="lazy" onerror="this.style.display='none'">
             </div>
             <div class="carousel-slide">
-              <img src="assets/precise-2.png" alt="Precise method" onerror="this.style.display='none'">
+              <img src="assets/precise-2.webp" width="1254" height="1254" alt="Precise method" loading="lazy" onerror="this.style.display='none'">
             </div>
             <div class="carousel-slide">
-              <img src="assets/precise-3.png" alt="Precise results" onerror="this.style.display='none'">
+              <img src="assets/precise-3.webp" width="1449" height="663" alt="Precise results" loading="lazy" onerror="this.style.display='none'">
             </div>
           </div>
           <button class="carousel-btn carousel-prev" aria-label="Previous image">‹</button>
@@ -574,7 +405,6 @@
       <div class="modal-abstract">
         <p class="modal-abstract-label">Abstract</p>
         <p>
-          <!-- TODO: 粘贴 MixGRPO 论文摘要 -->
           Although GRPO substantially enhances flow matching models in human preference alignment of image generation, methods such as FlowGRPO and DanceGRPO still exhibit inefficiency due to the necessity of sampling and optimizing over all denoising steps specified by the Markov Decision Process (MDP). In this paper, we propose MixGRPO, a novel framework that leverages the flexibility of mixed sampling strategies through the integration of stochastic differential equations (SDE) and ordinary differential equations (ODE). This streamlines the optimization process within the MDP to improve efficiency and boost performance. Specifically, MixGRPO introduces a sliding window mechanism, using SDE sampling and GRPO-guided optimization only within the window, while applying ODE sampling outside. This design confines sampling randomness to the time-steps within the window, thereby reducing the optimization overhead, and allowing for more focused gradient updates to accelerate convergence. Additionally, as time-steps beyond the sliding window are not involved in optimization, higher-order solvers are supported for faster sampling. So we present a faster variant, termed MixGRPO-Flash, which further improves training efficiency while achieving comparable performance. MixGRPO exhibits substantial gains across multiple dimensions of human preference alignment, outperforming DanceGRPO in both effectiveness and efficiency, with nearly 50% lower training time. Notably, MixGRPO-Flash further reduces training time by 71%.
         </p>
       </div>
@@ -582,13 +412,13 @@
         <div class="carousel">
           <div class="carousel-track">
             <div class="carousel-slide">
-              <img src="assets/mixgrpo-1.png" alt="MixGRPO overview" onerror="this.style.display='none'">
+              <img src="assets/mixgrpo-1.webp" width="1648" height="2476" alt="MixGRPO overview" loading="lazy" onerror="this.style.display='none'">
             </div>
             <div class="carousel-slide">
-              <img src="assets/mixgrpo-2.png" alt="MixGRPO method" onerror="this.style.display='none'">
+              <img src="assets/mixgrpo-2.webp" width="1296" height="746" alt="MixGRPO method" loading="lazy" onerror="this.style.display='none'">
             </div>
             <div class="carousel-slide">
-              <img src="assets/mixgrpo-3.png" alt="MixGRPO results" onerror="this.style.display='none'">
+              <img src="assets/mixgrpo-3.webp" width="867" height="697" alt="MixGRPO results" loading="lazy" onerror="this.style.display='none'">
             </div>
           </div>
           <button class="carousel-btn carousel-prev" aria-label="Previous image">‹</button>
@@ -637,14 +467,13 @@
         <div class="carousel">
           <div class="carousel-track">
             <div class="carousel-slide">
-              <!-- TODO: 将图片保存为 assets/diffcap-bench-1.png, -2.png, -3.png 等 -->
-              <img src="assets/diffcap-bench-1.png" alt="DiffCap-Bench overview" onerror="this.style.display='none'">
+              <img src="assets/diffcap-bench-1.webp" width="1188" height="646" alt="DiffCap-Bench overview" loading="lazy" onerror="this.style.display='none'">
             </div>
             <div class="carousel-slide">
-              <img src="assets/diffcap-bench-2.png" alt="DiffCap-Bench results" onerror="this.style.display='none'">
+              <img src="assets/diffcap-bench-2.webp" width="1348" height="564" alt="DiffCap-Bench results" loading="lazy" onerror="this.style.display='none'">
             </div>
             <div class="carousel-slide">
-              <img src="assets/diffcap-bench-3.png" alt="DiffCap-Bench examples" onerror="this.style.display='none'">
+              <img src="assets/diffcap-bench-3.webp" width="1305" height="740" alt="DiffCap-Bench examples" loading="lazy" onerror="this.style.display='none'">
             </div>
           </div>
           <button class="carousel-btn carousel-prev" aria-label="Previous image">‹</button>
@@ -682,8 +511,7 @@
       <div class="modal-abstract">
         <p class="modal-abstract-label">Experience</p>
         <p>
-          <!-- TODO: 在此填写实习的具体内容和感悟 -->
-          Working on flow-based generative models at Tencent Hunyuan.<br>
+          Worked on flow-based generative models at Tencent Hunyuan.<br>
           I had a wonderful and unforgettable internship experience at Tencent Hunyuan, where I met many friendly and helpful colleagues and learned a lot from them.
         </p>
       </div>
@@ -692,13 +520,13 @@
         <div class="carousel">
           <div class="carousel-track">
             <div class="carousel-slide">
-              <img src="assets/inter-tencent-1.jpg" alt="Tencent Hunyuan 1" onerror="this.style.display='none'">
+              <img src="assets/inter-tencent-1.webp" width="1200" height="1600" alt="Tencent Hunyuan 1" loading="lazy" onerror="this.style.display='none'">
             </div>
             <div class="carousel-slide">
-              <img src="assets/inter-tencent-2.jpg" alt="Tencent Hunyuan 2" onerror="this.style.display='none'">
+              <img src="assets/inter-tencent-2.webp" width="1077" height="2309" alt="Tencent Hunyuan 2" loading="lazy" onerror="this.style.display='none'">
             </div>
             <div class="carousel-slide">
-              <img src="assets/inter-tencent-3.jpg" alt="Tencent Hunyuan 3" onerror="this.style.display='none'">
+              <img src="assets/inter-tencent-3.webp" width="1080" height="1343" alt="Tencent Hunyuan 3" loading="lazy" onerror="this.style.display='none'">
             </div>
           </div>
           <button class="carousel-btn carousel-prev" aria-label="Previous image">‹</button>
@@ -709,6 +537,6 @@
     </div>
   </div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=6"></script>
 </body>
 </html>

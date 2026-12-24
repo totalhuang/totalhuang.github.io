@@ -7,17 +7,13 @@ Live at: https://totalhuang.github.io
 ## Structure
 
 ```
-├── index.html       # Main page
-├── style.css        # Styles (dark theme, modern design)
-├── script.js        # Interactions (scroll reveal, modals, navbar)
-└── assets/          # Images: avatar.jpg, photo.jpg, mixgrpo.jpg, ...
+├── index.html       # Page content and paper details
+├── style.css        # Styles (light and dark)
+├── script.js        # Paper dialogs and figure carousels
+└── assets/          # Paper figures and photos
 ```
 
-## TODO (fill in your content)
+## To do
 
-- `assets/avatar.jpg` – headshot (square, ≥300px)
-- `assets/photo.jpg`  – photo for About section (portrait, ~4:5 ratio)
-- `assets/mixgrpo.jpg` – MixGRPO paper figure/architecture diagram
-- MixGRPO abstract in `index.html` → `modal-mixgrpo` section
-- Twitter / LinkedIn / WeChat links in hero section
+- Twitter / LinkedIn / WeChat links in the intro
 - CV link when ready
